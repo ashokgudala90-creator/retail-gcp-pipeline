@@ -81,16 +81,5 @@ retail-gcp-pipeline/
 │   └── 05_archive.ipynb
 └── README.md
 ```
-
-## What I learned
-
-- Building a Bronze, Silver and Gold data model
-- Loading data incrementally with timestamps and `MERGE`
-- Running BigQuery notebooks from Airflow
-- Finding and fixing failed Airflow tasks using logs
-- Using service accounts with only the access they need
-
-## Next steps
-
 - Add the Products and Payments dashboard pages
 - Add the SQL that creates the tables and views
