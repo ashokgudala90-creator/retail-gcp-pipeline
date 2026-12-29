@@ -34,15 +34,5 @@ retail-gcp-pipeline/
 ├── README.md
 └── Retail_Sales_Report.pdf
 ```
-
-## What I learned
-
-- Building a Bronze, Silver and Gold data model
-- Loading data incrementally with timestamps and `MERGE`
-- Running BigQuery notebooks from Airflow
 - Finding and fixing failed Airflow tasks using logs
 - Using service accounts with only the access they need
-
-## Next steps
-
-- Add the SQL that creates the tables and views
