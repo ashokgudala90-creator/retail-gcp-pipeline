@@ -1,0 +1,21 @@
+customer_id,customer_name,email,city,state,signup_date
+CUST00501,Priya Das,priya.das501@example.com,Delhi,Delhi,2026-12-21
+CUST00502,Arjun Rao,arjun.rao502@example.com,Visakhapatnam,Andhra Pradesh,2026-12-21
+CUST00503,Arjun Singh,arjun.singh503@example.com,Kolkata,West Bengal,2026-12-21
+CUST00504,Anjali Das,anjali.das504@example.com,Mysuru,Karnataka,2026-12-22
+CUST00505,Aarav Gupta,aarav.gupta505@example.com,Hyderabad,Telangana,2026-12-21
+CUST00506,Suresh Patel,suresh.patel506@example.com,Hyderabad,Telangana,2026-12-22
+CUST00507,Kiran Nair,kiran.nair507@example.com,Hyderabad,Telangana,2026-12-22
+CUST00508,Naveen Patel,naveen.patel508@example.com,Jaipur,Rajasthan,2026-12-21
+CUST00509,Vikram Sharma,vikram.sharma509@example.com,Jaipur,Rajasthan,2026-12-22
+CUST00510,Anjali Das,anjali.das510@example.com,Mumbai,Maharashtra,2026-12-22
+CUST00511,Meena Sharma,meena.sharma511@example.com,Chennai,Tamil Nadu,2026-12-22
+CUST00512,Kavya Rao,kavya.rao512@example.com,Jaipur,Rajasthan,2026-12-22
+CUST00513,Kiran Gupta,kiran.gupta513@example.com,Jaipur,Rajasthan,2026-12-22
+CUST00514,Lakshmi Reddy,lakshmi.reddy514@example.com,Vijayawada,Andhra Pradesh,2026-12-22
+CUST00515,Priya Nair,priya.nair515@example.com,Delhi,Delhi,2026-12-22
+CUST00516,Swathi Kumar,swathi.kumar516@example.com,Mysuru,Karnataka,2026-12-21
+CUST00517,Priya Kumar,priya.kumar517@example.com,Visakhapatnam,Andhra Pradesh,2026-12-22
+CUST00518,Manoj Iyer,manoj.iyer518@example.com,Visakhapatnam,Andhra Pradesh,2026-12-22
+CUST00519,Naveen Sharma,naveen.sharma519@example.com,Vijayawada,Andhra Pradesh,2026-12-22
+CUST00520,Kavya Kumar,kavya.kumar520@example.com,Pune,Maharashtra,2026-12-22

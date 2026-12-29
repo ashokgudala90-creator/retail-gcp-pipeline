@@ -1,0 +1,104 @@
+product_id,product_name,category,brand,mrp,selling_price
+PROD0001,Novix Smartphone 128GB,Mobiles,Novix,19482,17585
+PROD0002,Zentra Smartphone 128GB,Mobiles,Zentra,19304,18274
+PROD0003,Urbano Smartphone 128GB,Mobiles,Urbano,17505,15358
+PROD0004,Kairo Smartphone 128GB,Mobiles,Kairo,16798,12977
+PROD0005,Novix Smartphone 256GB,Mobiles,Novix,22438,16590
+PROD0006,Zentra Smartphone 256GB,Mobiles,Zentra,26042,22788
+PROD0007,Urbano Smartphone 256GB,Mobiles,Urbano,21331,16859
+PROD0008,Kairo Smartphone 256GB,Mobiles,Kairo,21772,20602
+PROD0009,Novix Feature Phone,Mobiles,Novix,2189,1661
+PROD0010,Zentra Feature Phone,Mobiles,Zentra,1974,1559
+PROD0011,Urbano Feature Phone,Mobiles,Urbano,2030,1658
+PROD0012,Kairo Feature Phone,Mobiles,Kairo,2326,1703
+PROD0013,Novix Power Bank,Mobiles,Novix,1628,1166
+PROD0014,Zentra Power Bank,Mobiles,Zentra,1375,1208
+PROD0015,Urbano Power Bank,Mobiles,Urbano,1417,1137
+PROD0016,Kairo Power Bank,Mobiles,Kairo,1381,1165
+PROD0017,Novix Phone Case,Mobiles,Novix,379,295
+PROD0018,Zentra Phone Case,Mobiles,Zentra,370,302
+PROD0019,Urbano Phone Case,Mobiles,Urbano,441,322
+PROD0020,Kairo Phone Case,Mobiles,Kairo,491,411
+PROD0021,Novix Laptop 15 inch,Electronics,Novix,52214,46572
+PROD0022,Zentra Laptop 15 inch,Electronics,Zentra,43773,36144
+PROD0023,Urbano Laptop 15 inch,Electronics,Urbano,57373,52085
+PROD0024,Kairo Laptop 15 inch,Electronics,Kairo,50931,39524
+PROD0025,Novix Bluetooth Headphones,Electronics,Novix,1928,1800
+PROD0026,Zentra Bluetooth Headphones,Electronics,Zentra,1979,1854
+PROD0027,Urbano Bluetooth Headphones,Electronics,Urbano,2214,1707
+PROD0028,Kairo Bluetooth Headphones,Electronics,Kairo,1862,1394
+PROD0029,Novix Smart Watch,Electronics,Novix,3846,2956
+PROD0030,Zentra Smart Watch,Electronics,Zentra,3448,2943
+PROD0031,Urbano Smart Watch,Electronics,Urbano,2811,2418
+PROD0032,Kairo Smart Watch,Electronics,Kairo,3409,2881
+PROD0033,Novix Wireless Mouse,Electronics,Novix,676,578
+PROD0034,Zentra Wireless Mouse,Electronics,Zentra,881,691
+PROD0035,Urbano Wireless Mouse,Electronics,Urbano,887,630
+PROD0036,Kairo Wireless Mouse,Electronics,Kairo,870,626
+PROD0037,Novix Tablet 10 inch,Electronics,Novix,20469,18273
+PROD0038,Zentra Tablet 10 inch,Electronics,Zentra,16092,12112
+PROD0039,Urbano Tablet 10 inch,Electronics,Urbano,18060,15432
+PROD0040,Kairo Tablet 10 inch,Electronics,Kairo,14592,13457
+PROD0041,Novix Men T-Shirt,Fashion,Novix,557,479
+PROD0042,Zentra Men T-Shirt,Fashion,Zentra,509,387
+PROD0043,Urbano Men T-Shirt,Fashion,Urbano,610,488
+PROD0044,Kairo Men T-Shirt,Fashion,Kairo,539,470
+PROD0045,Novix Women Kurti,Fashion,Novix,865,695
+PROD0046,Zentra Women Kurti,Fashion,Zentra,976,766
+PROD0047,Urbano Women Kurti,Fashion,Urbano,860,787
+PROD0048,Kairo Women Kurti,Fashion,Kairo,923,874
+PROD0049,Novix Jeans,Fashion,Novix,1556,1244
+PROD0050,Zentra Jeans,Fashion,Zentra,1805,1495
+PROD0051,Urbano Jeans,Fashion,Urbano,1412,1073
+PROD0052,Kairo Jeans,Fashion,Kairo,1422,1155
+PROD0053,Novix Running Shoes,Fashion,Novix,2389,1702
+PROD0054,Zentra Running Shoes,Fashion,Zentra,3194,2925
+PROD0055,Urbano Running Shoes,Fashion,Urbano,2667,2508
+PROD0056,Kairo Running Shoes,Fashion,Kairo,3151,2846
+PROD0057,Novix Jacket,Fashion,Novix,2800,2464
+PROD0058,Zentra Jacket,Fashion,Zentra,2146,1587
+PROD0059,Urbano Jacket,Fashion,Urbano,2855,2331
+PROD0060,Kairo Jacket,Fashion,Kairo,2752,2268
+PROD0061,Novix Bedsheet Set,Home,Novix,935,746
+PROD0062,Zentra Bedsheet Set,Home,Zentra,1081,821
+PROD0063,Urbano Bedsheet Set,Home,Urbano,1132,806
+PROD0064,Kairo Bedsheet Set,Home,Kairo,1011,858
+PROD0065,Novix LED Lamp,Home,Novix,988,857
+PROD0066,Zentra LED Lamp,Home,Zentra,810,568
+PROD0067,Urbano LED Lamp,Home,Urbano,753,552
+PROD0068,Kairo LED Lamp,Home,Kairo,803,635
+PROD0069,Novix Wall Clock,Home,Novix,635,451
+PROD0070,Zentra Wall Clock,Home,Zentra,551,463
+PROD0071,Urbano Wall Clock,Home,Urbano,625,482
+PROD0072,Kairo Wall Clock,Home,Kairo,631,512
+PROD0073,Novix Curtains,Home,Novix,1342,1216
+PROD0074,Zentra Curtains,Home,Zentra,1378,1175
+PROD0075,Urbano Curtains,Home,Urbano,1140,825
+PROD0076,Kairo Curtains,Home,Kairo,1258,1190
+PROD0077,Novix Storage Box,Home,Novix,504,398
+PROD0078,Zentra Storage Box,Home,Zentra,430,365
+PROD0079,Urbano Storage Box,Home,Urbano,476,337
+PROD0080,Kairo Storage Box,Home,Kairo,411,361
+PROD0081,Novix Mixer Grinder,Appliances,Novix,3663,3039
+PROD0082,Zentra Mixer Grinder,Appliances,Zentra,2877,2656
+PROD0083,Urbano Mixer Grinder,Appliances,Urbano,2866,2673
+PROD0084,Kairo Mixer Grinder,Appliances,Kairo,3081,2459
+PROD0085,Novix Electric Kettle,Appliances,Novix,1489,1355
+PROD0086,Zentra Electric Kettle,Appliances,Zentra,1477,1221
+PROD0087,Urbano Electric Kettle,Appliances,Urbano,1433,1178
+PROD0088,Kairo Electric Kettle,Appliances,Kairo,1461,1196
+PROD0089,Novix Microwave Oven,Appliances,Novix,8158,6386
+PROD0090,Zentra Microwave Oven,Appliances,Zentra,8493,6829
+PROD0091,Urbano Microwave Oven,Appliances,Urbano,9206,8512
+PROD0092,Kairo Microwave Oven,Appliances,Kairo,11238,9634
+PROD0093,Novix Iron Box,Appliances,Novix,1251,958
+PROD0094,Zentra Iron Box,Appliances,Zentra,1277,1204
+PROD0095,Urbano Iron Box,Appliances,Urbano,1243,940
+PROD0096,Kairo Iron Box,Appliances,Kairo,1011,829
+PROD0097,Novix Air Fryer,Appliances,Novix,6102,5371
+PROD0098,Zentra Air Fryer,Appliances,Zentra,6652,5288
+PROD0099,Urbano Air Fryer,Appliances,Urbano,6756,5138
+PROD0100,Kairo Air Fryer,Appliances,Kairo,6208,5432
+PROD0001,Novix Smartphone 128GB,Mobiles,Novix,19482,17585
+PROD0002,Zentra Smartphone 128GB,Mobiles,Zentra,19304,18274
+PROD0003,Urbano Smartphone 128GB,Mobiles,Urbano,17505,15358
